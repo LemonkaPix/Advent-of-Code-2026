@@ -4,8 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3ddf3fec-8bde-43a3-bead-6c9f3aeb3830" name="Changes" comment="Project Init">
+    <list default="true" id="3ddf3fec-8bde-43a3-bead-6c9f3aeb3830" name="Changes" comment="new folder names">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Day_02/Day_2.py" beforeDir="false" afterPath="$PROJECT_DIR$/Day_02/Day_2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Day_02/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Day_02/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Day_03/Day_3.py" beforeDir="false" afterPath="$PROJECT_DIR$/Day_03/Day_3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Day_03/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Day_03/input.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,9 +26,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
   <component name="ProjectId" id="3Mrf7kL29HoT9xd8rH3AxdHkPD4" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -38,6 +42,8 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.Day_0.executor": "Run",
     "Python.Day_1.executor": "Run",
+    "Python.Day_2.executor": "Run",
+    "Python.Day_3.executor": "Run",
     "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -75,11 +81,40 @@
       <option name="project" value="LOCAL" />
       <updated>1796113788469</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Day 1">
+      <option name="closed" value="true" />
+      <created>1796132330287</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796132330287</updated>
+    </task>
+    <task id="LOCAL-00003" summary="new folder names">
+      <option name="closed" value="true" />
+      <created>1796132779434</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796132779434</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Project Init" />
-    <option name="LAST_COMMIT_MESSAGE" value="Project Init" />
+    <MESSAGE value="Day 1" />
+    <MESSAGE value="new folder names" />
+    <option name="LAST_COMMIT_MESSAGE" value="new folder names" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/Day_03/Day_3.py</url>
+          <line>18</line>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
